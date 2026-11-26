@@ -11,7 +11,7 @@
 
 ---
 
-A **Full Stack Java & Spring Boot Engineer** passionate about building **cloud-native**, **high-performance**, and **scalable** applications using  
+A **Full Stack Python Fast API Engineer** passionate about building **cloud-native**, **high-performance**, and **scalable** applications using  
 **Fast API · Microservices · Docker · Kubernetes · AWS · Azure · PostgreSQL · React**.
 
 I focus heavily on **backend engineering**, **distributed systems**, and **DevOps automation**—while still loving to build clean and interactive **React** frontends.
