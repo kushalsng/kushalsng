@@ -12,15 +12,15 @@
 ---
 
 A **Full Stack Java & Spring Boot Engineer** passionate about building **cloud-native**, **high-performance**, and **scalable** applications using  
-**Spring Boot · Microservices · Docker · Kubernetes · AWS · Azure · PostgreSQL · React**.
+**Fast API · Microservices · Docker · Kubernetes · AWS · Azure · PostgreSQL · React**.
 
 I focus heavily on **backend engineering**, **distributed systems**, and **DevOps automation**—while still loving to build clean and interactive **React** frontends.
 ---
 ### 🚀 What I Do
-- 🔭 Currently building production-grade systems using **Spring Boot, Java, Microservices, PostgreSQL, Docker, Azure**
+- 🔭 Currently building production-grade systems using **Fast API, Python, Microservices, PostgreSQL, Docker, Azure**
 - 🌱 Previously worked extensively on **React**, full-stack applications, and cloud automation
 - 👯 Looking to collaborate on **Spring, Cloud Native, and Distributed Systems** projects
-- 💬 Ask me about **Spring Boot, Microservices, HL7, Cloud, CI/CD, DSA**
+- 💬 Ask me about **Fast API, RAG, Microservices, HL7, Cloud, CI/CD, DSA**
 - ⚡ Strong problem-solving foundation with competitive programming background
 
 ---
